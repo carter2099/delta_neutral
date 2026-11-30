@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.42] - 2026-11-30
+
+### Security
+- Bumped websocket-driver from 0.8.2 to 0.9.1 (GHSA-pf93-24xc-xgxc).
+
 ## [0.1.41] - 2026-11-26
 
 ### Changed
