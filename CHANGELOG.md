@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.43] - 2026-12-02
+
+### Security
+- Bumped addressable from 2.9.2 to 2.10.0 (CVE-2026-141524, CVE-2026-141525, CVE-2026-141526, CVE-2026-141527, CVE-2026-141528, CVE-2026-141529, CVE-2026-141530, CVE-2026-141531, CVE-2026-141532, CVE-2026-141535, CVE-2026-141536, CVE-2026-141537, CVE-2026-141538, CVE-2026-141539).
+
 ## [0.1.42] - 2026-11-30
 
 ### Security
