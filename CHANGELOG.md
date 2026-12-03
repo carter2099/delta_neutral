@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.44] - 2026-12-03
+
+### Changed
+- Bumped webmock from 3.41.0 to 3.42.0
+- Bumped puma from 8.1.2 to 8.1.4
+- Bumped yard from 0.9.45 to 0.9.46
+
 ## [0.1.43] - 2026-12-02
 
 ### Security
