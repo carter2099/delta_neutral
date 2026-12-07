@@ -1,3 +1,3 @@
 module DeltaNeutral
-  VERSION = "0.1.45"
+  VERSION = "0.1.46"
 end

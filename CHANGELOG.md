@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.46] - 2026-12-07
+
+### Changed
+- Bumped webmock from 3.42.0 to 4.0.0 (test-only; the suite uses none of its breaking patterns)
+
 ## [0.1.45] - 2026-12-05
 
 ### Security
