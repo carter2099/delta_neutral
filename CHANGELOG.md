@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.47] - 2026-12-09
+
+### Changed
+- Bumped image_processing from 2.2.2 to 2.3.1
+- Bumped webmock from 4.0.0 to 4.4.1 (adds diff-lcs 2.1.0 as a test dependency)
+
 ## [0.1.46] - 2026-12-07
 
 ### Changed
