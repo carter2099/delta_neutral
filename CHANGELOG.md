@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.48] - 2026-12-16
+
+### Changed
+- Bumped yard from 0.9.46 to 0.9.47
+- Bumped bootsnap from 1.26.2 to 1.27.0
+- Bumped puma from 8.1.4 to 8.2.0
+- Bumped debug from 1.11.1 to 1.11.2
+- Bumped hyperliquid from 2.0.1 to 2.0.2 (adds httpx as a runtime dependency)
+- Bumped selenium-webdriver from 4.54.0 to 4.55.0
+
 ## [0.1.47] - 2026-12-09
 
 ### Changed
