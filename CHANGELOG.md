@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.49] - 2026-12-18
+
+### Security
+- Bumped crass from 1.0.8 to 1.0.10 (GHSA-cpc4-vxpc-8mf7, GHSA-r354-rvfx-wqvc).
+
 ## [0.1.48] - 2026-12-16
 
 ### Changed
