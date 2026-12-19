@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.50] - 2026-12-19
+
+### Security
+- Bumped action_text-trix from 2.1.18 to 2.1.21 (GHSA-9r93-g3mq-3hqw, GHSA-gvfx-pgvh-w672).
+
 ## [0.1.49] - 2026-12-18
 
 ### Security
