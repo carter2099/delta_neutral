@@ -32,6 +32,10 @@ gem "eth"
 gem "rbsecp256k1", github: "carter2099/rbsecp256k1", ref: "bbfe3e346828e39d13aa590cca7cc74f663d2fde"
 gem "nokogiri", ">= 1.19.1"
 gem "rack", ">= 3.2.5"
+# rdoc 8 no longer depends on psych, so without this the app would load Ruby's
+# default psych (5.2.x), which is affected by GHSA-cc8r-2g8f-7gh9,
+# GHSA-g66p-mmhj-j648 and GHSA-jq8v-72r3-49jr.
+gem "psych", ">= 5.5.4"
 
 # Windows does not include zoneinfo files, so bundle the tzinfo-data gem
 gem "tzinfo-data", platforms: %i[ windows jruby ]

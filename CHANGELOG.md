@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.51] - 2026-12-24
+
+### Security
+- Bumped bootsnap from 1.27.0 to 1.27.1 (GHSA-g89x-j74c-fw84).
+- Bumped kamal from 2.12.0 to 2.13.0 (GHSA-4php-9m4f-pxp7: it boots kamal-proxy 0.10.5). If you deploy with Kamal, run `kamal proxy reboot` afterwards; upgrading the gem alone does not replace a running proxy.
+- Bumped psych from 5.3.1 to 5.5.5 (GHSA-cc8r-2g8f-7gh9, GHSA-g66p-mmhj-j648, GHSA-jq8v-72r3-49jr). The Gemfile now requires `psych >= 5.5.4` directly, because rdoc 8 no longer depends on it.
+- Bumped rdoc from 7.2.0 to 8.2.0 (GHSA-r7hm-9qmr-qfh4; adds rbs 4.3.0 as a dependency).
+- Bumped rubyzip from 3.7.0 to 3.9.0 (GHSA-52ff-mjh2-chm5, GHSA-8r6w-687c-6m4x, GHSA-fmhr-2h97-2qjq).
+
+### Changed
+- Bumped thruster from 0.1.28 to 0.1.29
+- Bumped debug from 1.11.2 to 1.13.2
+
 ## [0.1.50] - 2026-12-19
 
 ### Security
