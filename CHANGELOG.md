@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.52] - 2026-12-28
+
+### Security
+- Bumped nokogiri from 1.19.7 to 1.19.8 (GHSA-6hw9-9f4r-6qjx, GHSA-gqcm-cgjr-rj43, GHSA-m2m9-x8hc-cr69).
+
 ## [0.1.51] - 2026-12-24
 
 ### Security
