@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.53] - 2026-12-30
+
+### Changed
+- Bumped tailwindcss-rails from 4.7.0 to 4.7.1
+- Bumped yard from 0.9.47 to 0.9.49
+- Bumped puma from 8.2.0 to 8.2.1
+- Bumped image_processing from 2.3.1 to 2.3.4
+- Bumped sqlite3 from 2.10.2 to 2.12.0
+- Bumped debug from 1.13.2 to 1.13.3
+- Bumped nokogiri from 1.19.8 to 1.20.0
+- Bumped thruster from 0.1.29 to 0.1.30
+
 ## [0.1.52] - 2026-12-28
 
 ### Security
