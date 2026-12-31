@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.1.54] - 2026-12-31
+
+### Security
+- Bumped msgpack from 1.8.7 to 1.8.8 (GHSA-2h8x-wf8h-5gp6, GHSA-9jqc-mfr7-47f3, GHSA-vqmj-5m9p-qq9h).
+
 ## [0.1.53] - 2026-12-30
 
 ### Changed
